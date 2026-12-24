@@ -445,6 +445,28 @@ entries:
   ksqldb:
   - apiVersion: v2
     appVersion: 0.29.0
+    created: "2026-12-24T11:24:52.652279+08:00"
+    dependencies:
+    - condition: kafka.create
+      name: kafka
+      repository: https://charts.bitnami.com/bitnami/
+      version: 19.0.x
+    description: Confluent ksqlDB Helm Chart
+    digest: f2094f3653d47d08db13dcd0c61c08fb0768c09fac984028d263a0a8f34037f4
+    icon: https://github.com/licenseware/helm-charts/raw/main/static/png/ksqldb.jpg
+    keywords:
+    - ksqldb
+    - confluent
+    - ksql
+    - kafka
+    - streaming
+    name: ksqldb
+    type: application
+    urls:
+    - https://gogovan.github.io/ggx-public-helm-chart/ksqldb-0.4.1-ggx.tgz
+    version: 0.4.1-ggx
+  - apiVersion: v2
+    appVersion: 0.29.0
     created: "2026-07-10T11:58:59.843073+08:00"
     dependencies:
     - condition: kafka.create
