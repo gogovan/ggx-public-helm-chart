@@ -1044,4 +1044,32 @@ entries:
     urls:
     - https://gogovan.github.io/ggx-public-helm-chart/tempo-1.1.0.tgz
     version: 1.1.0
+  kong-crds:
+  - apiVersion: v2
+    appVersion: "3.1"
+    created: "2026-12-22T11:45:36.423218+08:00"
+    description: Kong CRDs only, mirrored byte-for-byte from Kong/charts tag kong-2.14.0
+      (commit cad98ad8c7059894d432802ecc335e7e2dbbf6ea), path charts/kong/crds/.
+    digest: ccb7197555192160d9afda202c0653907d14bc2dea83b4b94b569a94d037a712
+    home: https://konghq.com/
+    name: kong-crds
+    sources:
+    - https://github.com/Kong/charts/tree/kong-2.14.0/charts/kong/crds
+    urls:
+    - https://gogovan.github.io/ggx-public-helm-chart/kong-crds-2.14.0.tgz
+    version: 2.14.0
+  kube-prometheus-stack-crds:
+  - apiVersion: v2
+    created: "2026-12-22T11:45:36.428946+08:00"
+    description: kube-prometheus-stack CRDs only, mirrored byte-for-byte from prometheus-community/helm-charts
+      tag kube-prometheus-stack-58.7.2 (commit c43f4b2d3351122dd0c4aa001dcf25dcffe84a02),
+      path charts/kube-prometheus-stack/charts/crds/crds/.
+    digest: 343cc12a4cf9debac262a35d709cca3760e6db9ec26707f30dff3bdd4a839d49
+    home: https://github.com/prometheus-operator/prometheus-operator
+    name: kube-prometheus-stack-crds
+    sources:
+    - https://github.com/prometheus-community/helm-charts/tree/kube-prometheus-stack-58.7.2/charts/kube-prometheus-stack/charts/crds/crds
+    urls:
+    - https://gogovan.github.io/ggx-public-helm-chart/kube-prometheus-stack-crds-58.7.2.tgz
+    version: 58.7.2
 generated: "2026-05-11T15:08:28.529427+08:00"
